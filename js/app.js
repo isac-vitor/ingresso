@@ -1,25 +1,6 @@
-//CÓDIGO EM PROGRAMAÇÃO IMPERATIVA ABAIXO(resumido mas difícil manutenção)
-
-function comprar () {
-    let select = document.getElementById('tipo-ingresso');
-    let tipoDoSelect = select.value;
-    let qtdNum = parseInt(document.getElementById('qtd').value);
-    let fraseIngresso = select.options[select.selectedIndex].text;
-    let qtdIngressoId = document.getElementById(`qtd-${tipoDoSelect}`);
-    let qtdIngressoIdNum = parseInt(qtdIngressoId.textContent);
-    if(qtdNum > qtdIngressoIdNum) {
-        alert(`Existem ${qtdIngressoIdNum} ingressos do tipo [${fraseIngresso}].`)
-        return;
-    }
-
-    let novoTotal = qtdIngressoIdNum - qtdNum;
-    qtdIngressoId.textContent = novoTotal
-     
-}
-
 //CÓDIGO FUNCIONAL MODULAR ABAIXO(maior más de fácil manutenção)
 
-/*function comprar() {
+function comprar() {
     tipo = document.getElementById('tipo-ingresso');
     qtd = parseInt(document.getElementById('qtd').value);
 
@@ -63,6 +44,25 @@ function comprarSuperior(qtd) {
     qtdSuperior = qtdSuperior - qtd
     document.getElementById('qtd-superior').textContent = qtdSuperior;
     }
+}
+
+//CÓDIGO EM PROGRAMAÇÃO IMPERATIVA ABAIXO(resumido mas difícil manutenção)
+
+/*function comprar () {
+    let select = document.getElementById('tipo-ingresso');
+    let tipoDoSelect = select.value;
+    let qtdNum = parseInt(document.getElementById('qtd').value);
+    let fraseIngresso = select.options[select.selectedIndex].text;
+    let qtdIngressoId = document.getElementById(`qtd-${tipoDoSelect}`);
+    let qtdIngressoIdNum = parseInt(qtdIngressoId.textContent);
+    if(qtdNum > qtdIngressoIdNum) {
+        alert(`Existem ${qtdIngressoIdNum} ingressos do tipo [${fraseIngresso}].`)
+        return;
+    }
+
+    let novoTotal = qtdIngressoIdNum - qtdNum;
+    qtdIngressoId.textContent = novoTotal
+     
 }*/
 
 /*function converterParaInteiro(string) {
